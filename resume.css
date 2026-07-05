@@ -1,0 +1,33 @@
+body{
+    margin:0;
+    background:#f4f4f4;
+    font-family: Arial,sans-serif;
+}
+
+.resume{
+    width:800px;
+    max-width:90%;
+    margin:40px auto;
+    background:white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+h1{
+    color:#4f46e5;
+}
+
+h2{
+    color:#0ea5e9;
+    border-bottom:2px solid #ddd;
+    padding-bottom:5px;
+}
+
+ul{
+    padding-left:20px;
+}
+
+p,li{
+    line-height: 1.7;
+}
